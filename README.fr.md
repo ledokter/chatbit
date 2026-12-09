@@ -11,6 +11,8 @@
 
 <p align="center">
   <a href="https://chatbit.zap-info.com/fr/"><b>Site et téléchargement</b></a> ·
+  <a href="https://chatbit.zap-info.com/fr/guides/">Guides</a> ·
+  <a href="https://github.com/ledokter/chatbit-wiki">Wiki</a> ·
   <a href="https://www.youtube.com/@chatbit-messagerie">YouTube</a> ·
   <a href="README.md">README in English</a>
 </p>
